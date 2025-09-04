@@ -1,0 +1,46 @@
+.footer{
+    background: var(--primary-color-lighten);
+    padding: 2rem;
+
+&__container{
+    row-gap: 2rem;
+}
+&__logo{
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: var(--title-color);
+    font-weight: bold;
+    
+}
+&__links{
+    font-size: 0.9rem;
+}
+&__link{
+    font-size: 0.9rem;
+}
+&__title{
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+&__links{
+    display: grid;
+    row-gap: 0.5rem;
+}
+&__social{
+    display: flex;
+    column-gap: 1.5rem;
+    &-icon{
+        font-size: 1.25;
+        color: var(--title-color);
+    }
+}
+&__copy{
+    margin-top: 4rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+&_content{
+    padding-top: 0;
+}
+}

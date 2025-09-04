@@ -1,0 +1,114 @@
+@media screen and (min-width:567px) {
+    .home{
+        padding-top: 7rem;
+    }
+    .home__container,
+    .about__container,
+    .support__container,
+    .services__container,
+    .app__container,
+    .contact__container{
+        grid-template-columns:repeat(2,1fr) ;
+        align-items: center;
+    }
+    .footer_container{
+        grid-template-columns:repeat(2,1fr) ;}
+    .home__img{
+        order: 1;
+    }
+    
+    .svg__img{
+        width: 100%;
+    }
+    .about__img,
+    .app_img{
+        order: -1;
+        align-self: center;
+    }
+    .about__content,
+    .support__content,
+    .app__content,
+    .contact__content
+    {
+        text-align: right;
+    }
+    .section{ 
+        &__title{
+            text-align: right;
+        }
+    }
+}
+@media screen and (min-width: 767px) {
+    .header .nav  .nav__menu .nav__list{
+        flex-direction: row;
+        column-gap: 4rem;}
+   .nav {
+        &__toggle {
+            display: none;
+        }
+    }
+    .nav__link{
+        // flex-wrap: nowrap;
+        text-wrap: nowrap;
+    }
+
+}
+@media screen and (min-width:800px) {
+    h1{
+        font-size: 3rem;
+    }
+    h2{
+        font-size: 2.5rem;
+    }
+    h3{
+        font-size: 1.75rem;
+    }
+    h4{
+        font-size: 1rem;
+    }
+    body{
+        font-size: 1rem;
+    }
+}
+@media screen and (min-width:992px) {
+    .container {
+        width: 95vw;
+      }
+    .button__header {
+            display: block;
+    }
+    .svg__img{
+        width: 500px;
+}
+.services__container
+{
+    grid-template-columns:repeat(3,1fr) ;
+    align-items: stretch;
+}
+
+.footer{
+&_container{
+    grid-template-columns:repeat(5,1fr) ;
+    justify-content: stretch;
+    // align-items: center;
+
+}
+&__social-icon{
+    font-size: 1.5rem;
+}
+}
+.contact__container{
+    grid-template-columns:3fr 1.5fr 1.25fr ;
+    align-items: stretch;
+}
+.home__container,
+    .about__container,
+    .support__container,
+    .services__container,
+    .app__container{
+        column-gap:7rem ;
+    }
+    .app__buttons{
+        justify-content: start;
+    }
+}

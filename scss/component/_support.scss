@@ -1,0 +1,16 @@
+.support{
+    &__container{
+        gap:2rem
+    }
+
+    &__content{
+        text-align: center;
+    }
+    &__img{
+        width: 400px;
+        align-items: center;
+        text-align: center;
+        align-self: center;
+
+    }
+}

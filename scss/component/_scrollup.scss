@@ -1,0 +1,27 @@
+.scrollup{
+    position: fixed;
+    background-color: var(--primary-color);
+    right: 2rem;
+    bottom: -20%;
+    padding: 0.2rem 0.1rem;
+    width: 25px;
+    border-radius: 0.25rem;
+    opacity: 0.8;
+    transition: 0.3s;
+    text-align: center;
+
+    &:hover{
+        opacity: 1
+    }
+
+    &__icon{
+        font-size: 1.25rem;
+        color: var(--container-color);
+        align-self: center;
+        justify-self: center
+    }
+
+}
+.show-scroll{
+    display: none
+    }
